@@ -10,7 +10,7 @@ terraform = "1.17.2"
 terragrunt = "1.1.1"
 java = "openjdk-21"
 bun = "1.4.5"
-"github:pnpm/pnpm" = "11.17.0"
+"github:pnpm/pnpm" = "11.29.0"
 
 [settings]
 python.default_packages_file = "$HOME/.config/mise/.default-python-packages"
